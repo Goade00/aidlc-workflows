@@ -46,7 +46,7 @@ dev = [
     "pytest-asyncio>=1.4.0",
     "ruff>=0.15.16",
     "bandit>=1.9.4",
-    "semgrep>=1.165.0",
+    "semgrep>=1.190.0",
 ]
 
 [tool.ruff]

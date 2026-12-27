@@ -5,7 +5,6 @@ description = "Two-agent AIDLC workflow runner using Strands Agents"
 requires-python = ">=3.13"
 dependencies = [
     "strands-agents>=1.70.0",
-    "strands-agents-tools>=0.8.12",
     "pyyaml>=6.0",
 ]
 

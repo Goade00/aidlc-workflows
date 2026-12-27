@@ -16,6 +16,11 @@ dependencies = [
     "aidlc-trend-reports",
 ]
 
+[tool.uv]
+# Security: semgrep pins mcp==1.29.0 and wcmatch~=8.3, which have known CVEs.
+# Remove each override once semgrep allows the fixed version.
+override-dependencies = ["mcp>=1.30.0,<2", "wcmatch>=13.0.0"]
+
 [tool.uv.workspace]
 members = [
     "packages/execution",

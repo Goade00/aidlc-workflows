@@ -10,7 +10,6 @@ dependencies = [
     "pydantic>=2.0",
     "networkx>=3.0",
     "strands-agents>=1.0",
-    "strands-agents-tools>=0.1",
     "boto3",
     "jinja2",
     "rich",

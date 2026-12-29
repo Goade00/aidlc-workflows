@@ -1,27 +1,28 @@
 # Summary
 
-> replace with your summary...
+> Replace with your summary.
 
 ## Changes
 
-> replace with a description of the changes
+> Replace with a description of the changes.
 
 ## User experience
 
-> Please share what the user experience looks like before and after this change
+> Describe the user experience before and after this change.
 
 ## Checklist
 
-If your change doesn't seem to apply, please leave them unchecked.
+If an item does not apply, leave it unchecked.
 
 * [ ] I have reviewed the [contributing guidelines](https://github.com/awslabs/aidlc-workflows/blob/main/CONTRIBUTING.md)
 * [ ] I have performed a self-review of this change
 * [ ] Changes have been tested
 * [ ] Changes are documented
+* [ ] If this change adds an input to any fingerprint, epoch, or receipt identity, the description names the human-visible change it detects
 
-## Test Plan
+## Test plan
 
-> replace with instructions or a checklist for reviewers to verify
+> Replace with instructions or a checklist for reviewers to verify.
 
 ## Acknowledgment
 

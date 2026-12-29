@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Suggest an enhancement or improvement. For larger, design-level proposals, please use the [RFC template](https://github.com/awslabs/aidlc-workflows/issues/new?template=rfc.yml) instead.
+        Suggest an enhancement or improvement. For larger, design-level proposals, please use the RFC template instead.
 
   - type: textarea
     id: description
@@ -30,8 +30,8 @@ body:
       label: Version
       description: Which version of AI-DLC does this relate to?
       options:
-        - v1 (current)
-        - v2 (alpha)
+        - v2 (current on main)
+        - v1 (maintenance)
     validations:
       required: true
 
@@ -41,11 +41,13 @@ body:
       label: Area
       description: What area of AI-DLC does this relate to?
       options:
-        - Inception phase rules
-        - Construction phase rules
-        - Operations phase rules
-        - New extension (e.g., compliance, security)
-        - Platform support
+        - Initialization or workspace setup
+        - Ideation
+        - Inception
+        - Construction
+        - Operation
+        - Harness support
+        - Plugin ecosystem
         - Documentation
         - Other
     validations:

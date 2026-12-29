@@ -51,8 +51,8 @@ body:
       label: AI-DLC Version
       description: Which version of AI-DLC are you using?
       options:
-        - v1 (current)
-        - v2 (alpha)
+        - v2 (current on main)
+        - v1 (maintenance)
     validations:
       required: true
 
@@ -61,7 +61,7 @@ body:
     attributes:
       label: Release / Commit
       description: The release number or git commit hash if running from source.
-      placeholder: e.g., 0.1.5 or abc1234
+      placeholder: e.g., 2.6.124 or abc1234
 
   - type: dropdown
     id: phase
@@ -69,9 +69,11 @@ body:
       label: AI-DLC Phase
       description: Which workflow phase were you in when the bug occurred?
       options:
-        - Inception (requirements, user stories, application design)
-        - Construction (component design, code generation, testing)
-        - Operations (deployment, monitoring)
+        - Initialization
+        - Ideation
+        - Inception
+        - Construction
+        - Operation
         - Not phase-specific
     validations:
       required: true
@@ -79,16 +81,16 @@ body:
   - type: dropdown
     id: platform
     attributes:
-      label: Platform / IDE
-      description: Which platform or IDE are you using AI-DLC with?
+      label: Harness
+      description: Which harness are you using with AI-DLC?
       multiple: true
       options:
+        - Claude Code
         - Kiro IDE
         - Kiro CLI
-        - Amazon Q Developer IDE Plugin
-        - Cursor IDE
-        - Cline
-        - Claude Code
+        - Codex CLI
+        - Cursor
+        - opencode
         - GitHub Copilot
         - Other
     validations:
@@ -99,16 +101,16 @@ body:
     attributes:
       label: AI Model
       description: Which AI model were you using?
-      placeholder: e.g., Claude Sonnet 4, GPT-4o, Amazon Nova
+      placeholder: e.g., Claude Opus 4.8
 
   - type: textarea
     id: environment
     attributes:
       label: Environment
-      description: Any other relevant environment details (OS, IDE version, etc.).
+      description: Any other relevant environment details, such as OS and harness version.
       placeholder: |
         - OS: macOS 15.x
-        - IDE: VS Code 1.x
+        - Harness: Codex CLI 0.145.0
 
   - type: textarea
     id: additional
